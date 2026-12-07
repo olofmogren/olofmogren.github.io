@@ -1,7 +1,7 @@
 ---
 authors: Jonas Hentati-Sundberg, Henrik Österblom, Olof Mogren, Michael Dietze
 box-bg-imgsrc: ''
-doi: 
+doi: 'https://doi.org/10.1093/biosci/biag178'
 eprint: ''
 generatebibtex: 'yes'
 imgalt: 'From Adaptive to Automated Ecosystem Management'
