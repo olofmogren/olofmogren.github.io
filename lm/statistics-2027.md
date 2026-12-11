@@ -12,7 +12,7 @@ title: Learning Machines Statistics 2027
 
 ## 5 speakers
 
-Emanuele Rossi, Hao Wei, Maria Perez Ortiz, Nicola Messina, Yuki Miura
+Emanuele Rossi, Hao Wei, Maria Perez-Ortiz, Nicola Messina, Yuki Miura
 
 ## 5 affiliations
 
