@@ -11,7 +11,6 @@ venue:
 authors: Marie Korneliusson
 bibtex:
 permalink:
-pdf: 
-overwriteurl: https://odr.chalmers.se/bitstream/20.500.12380/256960/1/256960.pdf
+pdf: https://odr.chalmers.se/bitstream/20.500.12380/256960/1/256960.pdf
 externallink: http://omog.se/publications/2019/generative/
 ---
