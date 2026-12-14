@@ -10,11 +10,11 @@ title: Learning Machines Statistics 2027
 
 
 
-## 5 speakers
+## 6 speakers
 
-Emanuele Rossi, Hao Wei, Maria Perez-Ortiz, Nicola Messina, Yuki Miura
+Emanuele Rossi, Hao Wei, Maria Perez-Ortiz, Nicola Messina, Shirish Bhattarai, Yuki Miura
 
-## 5 affiliations
+## 6 affiliations
 
-ISTI-CNR, New York University, Sapienza University, Rome, Technical University of Munich (TUM), University College London
+ISTI-CNR, New York University, Sapienza University, Rome, Stockholm Environment Institute and Trase, Technical University of Munich (TUM), University College London
 
