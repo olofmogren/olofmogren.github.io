@@ -8,7 +8,9 @@ td, th {border: 1px solid #ccc; padding: 0.6em;}
 table {border-collapse: collapse;}
 </style><section>
   <div class="inner">
-    <div># Learning Machines Plan 2026
+    <div>
+
+# Learning Machines Plan 2026
 
 | date | speaker                                   | photo | shareable | meeting backdrop | youtube thumbnail | <a title="Speaker, Title, Abstract, Bio, Photo. Strikethrough means we don't have it yet.">comment</a>        |
 | ---- | ----------------------------------------- | ----- | ----- | ----- | ----- | -------------- |
@@ -75,6 +77,8 @@ table {border-collapse: collapse;}
 | <span style="color:red"> 2027-06-03 </span> | <span style="color:red"> BI-WEEKLY PAUSE </span> | <span style="color:red">  </span> | <span style="color:red">  ---  ---  </span> | <span style="color:red">  </span> | <span style="color:red">  </span> | <span style="color:red"> CANCELLED </span> |
 | <span style="color:purple"> 2027-06-10 </span> | <span style="color:purple"> *Up for grabs!!!* </span> | <span style="color:purple">  </span> | <span style="color:purple">  ---  ---  </span> | <span style="color:purple">  </span> | <span style="color:purple">  </span> | <span style="color:purple"> ~~STABP~~ </span> |
 | <span style="color:red"> 2027-06-17 </span> | <span style="color:red"> BI-WEEKLY PAUSE </span> | <span style="color:red">  </span> | <span style="color:red">  ---  ---  </span> | <span style="color:red">  </span> | <span style="color:red">  </span> | <span style="color:red"> CANCELLED </span> |
+
+
     </div>
   </div>
 </section>
