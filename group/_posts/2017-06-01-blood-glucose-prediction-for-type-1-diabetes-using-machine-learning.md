@@ -1,6 +1,5 @@
 ---
-title: Blood Glucose Prediction for Type 1 Diabetes using Machine Learning
-
+title: "Blood Glucose Prediction for Type 1 Diabetes using Machine Learning"
 layout: posts
 tags:
  - masterthesis
@@ -25,4 +24,3 @@ pdf:
 overwriteurl: 
 externallink: http://studentarbeten.chalmers.se/publication/251317-blood-glucose-prediction-for-type-1-diabetes-using-machine-learning-long-short-term-memory-based-mod
 ---
-
