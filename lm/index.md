@@ -8,7 +8,7 @@ td, th {border: 1px solid #ccc; padding: 0.6em;}
 table {border-collapse: collapse;}
 </style><section>
   <div class="inner">
-    <div>
+    <div markdown="1">
 
 # Learning Machines Plan 2026
 
