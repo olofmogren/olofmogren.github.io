@@ -3,7 +3,7 @@ title: "Using Classification Algorithms for Smart Suggestions in Accounting Syst
 layout: posts
 tags:
 - masterthesis
-imgsrc:
+imgsrc: /group/theses/images/2015-bengtsson-jansson.png
 imgalt:
 longversion: "Master's thesis at Chalmers University of Technology investigating classification algorithms for smart suggestions in accounting systems. Main supervisor: Olof Mogren. Chalmers University of Technology."
 shortversion: "Classification algorithms for smart suggestions in accounting systems."
