@@ -3,7 +3,7 @@ title: "Text sumarization using transfer learning"
 layout: posts
 tags:
 - masterthesis
-imgsrc: /theses/images/2019-risne-siitova.png
+imgsrc: /group//theses/images/2019-risne-siitova.png
 imgalt:
 longversion: "Master's thesis at Chalmers University of Technology investigating automatic text summarization using transfer learning. Main supervisor: Olof Mogren. Text summarization using transfer learning: Extractive and abstractive summarization using BERT and GPT-2 on news and podcast data. In collaboration with Spotify."
 shortversion: "Automatic text summarization using transfer learning. Text summarization using transfer learning: Extractive and abstractive summarization using BERT and GPT-2 on news and podcast data. In collaboration with Spotify."
